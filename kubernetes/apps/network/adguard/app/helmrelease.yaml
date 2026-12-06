@@ -15,7 +15,7 @@ spec:
           app:
             image:
               repository: adguard/adguardhome
-              tag: v0.107.74@sha256:f29c58a91f79387cbbbb042e140814f58e830d457d44af03d662c8df43db9dea
+              tag: v1.0.1@sha256:53ab56791bd418ba6675f8a57ff48e4c24333cfe01dd522af9373d33527ce54d
             env:
               TZ: America/New_York
             resources:
